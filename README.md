@@ -1,6 +1,9 @@
 # DCIT 201 – Programming I: PHP OOP Assignment 2
 
 ## Student Information
+- Declaration
+
+- I Dzikunu Edward comfirm that, my name is visible under collaborators because my laptop was used by Eunice  for the assignment 
 
 - **Full Name:** Eunice Ansah Conquer
 - **Student ID:** 22483843
